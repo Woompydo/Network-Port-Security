@@ -48,6 +48,9 @@ Now, let's get the switch to automatically learn and store the MAC addresses. To
 
 <img width="254" height="86" alt="image" src="https://github.com/user-attachments/assets/001bf0fe-5dae-4efd-95f1-90fa0325960c" />
 
+After that, we can now test Port Security! Disconnect the Ethernet cable from one of the PCs and replace it with a new one connected to the attacker PC. Make sure you use the same Ethernet port that we secured. Then, use the attacker's CLI to ping the other protected PC. If everything is configured correctly, the protected PC should not receive any packets from the attacker PC.
 
+<img width="371" height="151" alt="image" src="https://github.com/user-attachments/assets/d7c8f404-f27a-4c94-b35d-aaa9dc88ebbe" />
 
+And there we go! That's the basics of Port Security and how to set it up. Have fun with your projects!
 
