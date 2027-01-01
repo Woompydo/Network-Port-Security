@@ -42,6 +42,12 @@ Now there's some command lines that I should tell you that's important for confi
 
 - `Switch-1(config-if)# switchport port-security violation shutdown`, this command configures the switch to shut down the port if an unauthorized device connects or a port security violation occurs.
 
+## Step 3: Verification
+
+Now, let's get the switch to automatically learn and store the MAC addresses. To do this, we need to ping the PCs from each other. If the ping is successful, you should see a table like this.
+
+<img width="254" height="86" alt="image" src="https://github.com/user-attachments/assets/001bf0fe-5dae-4efd-95f1-90fa0325960c" />
+
 
 
 
